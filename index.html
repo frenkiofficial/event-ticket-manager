@@ -1,0 +1,15 @@
+<!-- Built by @frenkiofficial — https://github.com/frenkiofficial -->
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Event Ticket Manager</title><link rel="stylesheet" href="styles.css"></head><body>
+<header><div><h1>Event Ticket Manager</h1><p>City Events Co. · quota, sales, revenue, and door check-in in one place.</p></div>
+<div class="actions"><button class="primary" id="sampleBtn">Sell a sample ticket</button><button id="resetBtn">Reset demo</button></div></header>
+<section class="stats">
+<div class="card"><span>Events</span><strong id="statEvents">–</strong></div>
+<div class="card"><span>Tickets sold</span><strong id="statSold">–</strong></div>
+<div class="card"><span>Ticket revenue</span><strong id="statRevenue">–</strong></div>
+<div class="card"><span>Checked in</span><strong id="statChecked">–</strong></div></section>
+<section class="toolbar"><div id="filters"></div><input id="search" type="search" placeholder="Search event or venue…" aria-label="Search"></section>
+<p id="countLine" class="count"></p>
+<main><section id="list" aria-label="Events"></section><aside id="detail" aria-label="Event details"></aside></main>
+<footer>Built by <a href="https://github.com/frenkiofficial">@frenkiofficial</a></footer>
+<script src="data.js"></script><script src="app.js"></script></body></html>
